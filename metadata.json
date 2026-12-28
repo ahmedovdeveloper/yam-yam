@@ -1,0 +1,6 @@
+{
+  "name": "YAM YAM — Oriental Food and Beverages",
+  "description": "Натуральные макаронные изделия быстрого приготовления YAM YAM от «ORIENTAL FOOD AND BEVERAGES» OK (ofab.uz). Состав, пищевая ценность, производство ISO 9001:2015 и контакты.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
